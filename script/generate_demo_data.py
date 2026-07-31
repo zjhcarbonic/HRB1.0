@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate small demo dataset for GS-agent_improve project."""
+"""Generate small demo dataset for HRBIA1.0 project."""
 import pandas as pd
 import numpy as np
 import os

@@ -1,5 +1,5 @@
-# GS-Agent: AI-Driven Genomic Selection Breeding Agent
-# GS-Agent：AI驱动的全基因组选择育种智能体
+# HRBIA1.0: Hybrid Rice Breeding Intelligent Agent
+# HRBIA1.0：杂交水稻育种智能体
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
@@ -72,8 +72,8 @@ Tested on / 已测试系统：
 ### Step 1: Clone the repository / 克隆仓库
 
 ```bash
-git clone https://github.com/your-username/GS-agent-improve.git
-cd GS-agent-improve
+git clone https://github.com/your-username/HRBIA1.0.git
+cd HRBIA1.0
 ```
 
 ### Step 2: Create a virtual environment (recommended) / 创建虚拟环境（推荐）
@@ -131,7 +131,7 @@ The demo dataset contains / 演示数据集包含：
 #### Option A: Shell Pipeline (Rule-Based Automation) / 方式A：Shell流水线（规则驱动）
 
 ```bash
-cd GS-agent_improve
+cd HRBIA1.0
 
 # Run the full pipeline with demo data / 使用演示数据运行全流程
 bash script/genomic_selection_agent.sh \
@@ -1223,7 +1223,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Repository / 仓库地址
 
-GitHub: [https://github.com/your-username/GS-agent-improve](https://github.com/your-username/GS-agent-improve)
+GitHub: [https://github.com/your-username/HRBIA1.0](https://github.com/your-username/HRBIA1.0)
 
 ---
 
